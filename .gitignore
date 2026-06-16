@@ -1,0 +1,8 @@
+# Only index.html and hero.jpg are deployed to Vercel
+node_modules/
+package-lock.json
+.vscode/
+56.jpg
+Gemini_Generated_Image_*.png
+index (4).html
+_*.png
