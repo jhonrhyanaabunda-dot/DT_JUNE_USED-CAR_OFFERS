@@ -568,6 +568,12 @@
   .spec-strip .num small { font-size: 14px; color: var(--ink-soft); font-weight: 400; margin-left: 3px; letter-spacing: 0; }
   .spec-strip .lbl { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: 0; line-height: 1.5; min-height: calc(11px * 1.5 * 2); display: flex; align-items: flex-start; }
 
+  /* Centered variant: number and label centered in each cell */
+  .spec-strip.centered .item { align-items: center; text-align: center; }
+  .spec-strip.centered .item:first-child { padding-left: 16px; }
+  .spec-strip.centered .item:last-child { padding-right: 16px; }
+  .spec-strip.centered .lbl { justify-content: center; text-align: center; }
+
   /* Stats variant: short numeric headers, bigger type, centered, modest breakout */
   .spec-strip.stats {
     background: var(--white);
@@ -1241,8 +1247,8 @@
 <header class="hero">
   <div class="wrap">
     <div class="eyebrow"><span class="pip"></span> Used / Certified Pre-Owned · Dalton Toyota National City</div>
-    <h1>Used car offers at <em>Dalton Toyota National City.</em></h1>
-    <p class="deck">Shopping used car offers near National City? We stock a rotating lineup of used and Toyota Certified Pre-Owned vehicles at 2400 National City Blvd, right on the Mile of Cars. Used inventory and pricing move daily, so we keep current offers posted online. See live inventory at toyotadalton.com, then call (619) 474-5573 to hold a vehicle before you drive over.</p>
+    <h1>Used cars at <em>Dalton Toyota National City.</em></h1>
+    <p class="deck">Shopping for used cars near National City? We stock a rotating lineup of used and Toyota Certified Pre-Owned vehicles at 2400 National City Blvd, right on the Mile of Cars. Used inventory and pricing move daily, so we keep current offers posted online. See live inventory at <a href="https://www.toyotadalton.com/" rel="noopener" target="_blank">toyotadalton.com</a>. Call (619) 474-5573 to hold a vehicle before you drive over.</p>
 
     <div class="hero-meta">
       <div class="item"><div class="lbl">Address</div><div class="val">2400 National City Blvd<small>National City, CA 91950</small></div></div>
@@ -1284,13 +1290,16 @@
     <!-- Main column -->
     <div class="body">
 
-      <!-- §01 What used car offers really means here -->
+      <!-- §01 What does a good used car offer actually mean -->
       <section class="s" id="meaning">
         <div class="section-num"><span>01</span><span>What a good offer is</span></div>
-        <h2 class="section-h">What "used car offers" <em>really means here</em>.</h2>
-        <p class="lede">When people search "used car offers," they are usually weighing two things at once: the price on the windshield and how much they can trust the car behind it. A good used offer is not just a low number. It is a vehicle that has been looked over, priced honestly against the market, and backed by a dealership that is still going to be there after you sign.</p>
-        <p>That is the lens we want you to shop with. We carry a mix of used vehicles across price points, plus a dedicated bench of Toyota Certified Pre-Owned units for buyers who want factory backing. Used stock turns over fast, and the specific cars, trims, mileage, and pricing shift as vehicles arrive and sell. Rather than publish a list that is stale by the weekend, we keep current used car offers and inventory live online.</p>
-        <p>Here is the honest read on used pricing, and it is not what most ads tell you: the cheapest sticker on a row is rarely the best offer. A car priced a few hundred dollars under everything else around it usually has a reason, a branded title, a gap in service history, deferred maintenance someone is hoping you will not catch. Last month our reconditioning team pulled a trade off our own intake line because the brake rotors were below spec and the prior owner had skipped two scheduled services; we declined to retail it as-is and sent it back for the work before it ever wore a price. The number you see on our used cars is the number after that step, not before it.</p>
+        <h2 class="section-h">What does a "good used car offer" <em>actually mean?</em></h2>
+        <p class="lede no-cap">When you search for "used car offers" in San Diego, you are usually weighing two things at once: <strong>the price on the windshield</strong> and <strong>how much you can trust the car behind it.</strong> A true "good offer" isn't immediately the lowest number you can find. It's a vehicle that has been rigorously inspected, priced honestly and fairly against the current market, and backed by a dealership that will still stand by you after you drive off the lot.</p>
+        <p>That is the lens we want you to shop with. Because the pre-owned market moves fast, our used stock turns over constantly. The specific makes, models, mileage, and pricing shift almost daily as vehicles arrive and sell. Rather than publishing a static list that is stale by the weekend, we keep our current used car inventory and active offers live and updated in real-time online.</p>
+        <p>We carry a diverse mix of reliable used vehicles across all price points, plus a dedicated selection of Toyota Certified Pre-Owned units for buyers looking for that extra factory backing.</p>
+        <p>Here's our honest take on used pricing: <strong>the cheapest sticker price is rarely the best actual offer.</strong> When a car is priced a few hundred dollars below everything else in the area, there is usually a hidden reason: a branded or salvage title, large gaps in the service history, or deferred maintenance the seller hopes you won't notice.</p>
+        <p style="margin-left:40px;"><strong>Real example:</strong> Just last month, our reconditioning team pulled a trade-in right off our intake line. The prior owner had skipped multiple scheduled services, and the brake rotors were well below safety specs. While a less reputable lot might have washed it and slapped a "cheap" price tag on it, we refused to retail it as-is. We sent it straight to the shop for full repairs before it ever hit the lot.</p>
+        <p>The number you see on our used cars is the price <em>after</em> we've ensured the vehicle is safe, reliable, and ready for the road, never before.</p>
 
         <blockquote class="pull">
           Want to see what is available right now? Browse current used and Certified Pre-Owned inventory at toyotadalton.com, then call (619) 474-5573 to hold a vehicle for a test drive before you make the trip in.
@@ -1303,10 +1312,10 @@
       <section class="s" id="used-vs-cpo">
         <div class="section-num"><span>02</span><span>Two lanes</span></div>
         <h2 class="section-h">Used vs. Toyota <em>Certified Pre-Owned</em>.</h2>
-        <p class="lede">Not every used buyer needs the same thing, so it helps to know the two lanes before you shop.</p>
+        <p class="lede no-cap">Not every used buyer needs the same thing, so it helps to know what you're getting into before you shop.</p>
 
         <h3>Standard used vehicles</h3>
-        <p>These are our broadest, most varied offers, a range of makes, model years, and mileage at different price points. This is the lane for a buyer who wants the most flexibility on budget and is comfortable evaluating a vehicle on its own merits. It is often where the lowest sticker prices live. Every used unit we retail gets a multi-point inspection from our service team before it goes on the lot, and we ran a CARFAX history report on each one so you are not buying blind.</p>
+        <p>These are our broadest, most varied offers, with a range of makes, model years, and mileage at different price points. This is the route for a buyer who wants the most flexibility on budget and is comfortable evaluating a vehicle on its own merits. Expect lower sticker prices here. Every used unit we offer gets a multi-point inspection from our service team before it goes on the lot, and we ran a CARFAX history report on each one so you aren't buying blind.</p>
 
         <h3>Toyota Certified Pre-Owned (CPO)</h3>
         <p>Toyota Certified Used Vehicles are the factory's own used-vehicle program, and the bar is concrete. Per <a href="https://www.toyotacertified.com/inspection" rel="noopener" target="_blank">Toyota's official certification standards</a>, every Toyota Certified Used Vehicle passes a 160-point quality assurance inspection, and each Certified hybrid is held to a tighter 174-point standard. Toyota also requires a CARFAX Vehicle History Report on every certified unit, so the car's reported past is part of the offer, not an afterthought.</p>
@@ -1392,30 +1401,30 @@
           </article>
         </div>
 
-        <div class="spec-strip">
+        <div class="spec-strip centered">
           <div class="item"><div class="num">160<small>-pt</small></div><div class="lbl">Toyota CPO quality inspection</div></div>
           <div class="item"><div class="num">174<small>-pt</small></div><div class="lbl">Tighter standard on certified hybrids</div></div>
           <div class="item"><div class="num">7<small> yr</small></div><div class="lbl">Gold powertrain warranty · 100k mi</div></div>
-          <div class="item" style="align-items:center; text-align:center; padding-right:16px;"><div class="num">12<small> mo</small></div><div class="lbl">Gold comprehensive warranty · 12k mi</div></div>
+          <div class="item"><div class="num">12<small> mo</small></div><div class="lbl">Gold comprehensive warranty · 12k mi</div></div>
         </div>
 
-        <p>The practical move: decide which lane matters more to you, lowest price or factory backing, then check live inventory for what is currently in stock in that lane. We will walk you through the certification status on any specific vehicle and show you which tier, Gold or Silver, a given car carries.</p>
+        <p>Pick what matters more to you: lowest price or factory backing. Then check live inventory for what's currently in stock. We'll walk you through the certification status on a specific vehicle and, if it's a CPO, the tier it's in.</p>
       </section>
 
       <!-- §03 Most-requested used Toyotas -->
       <section class="s" id="models">
         <div class="section-num"><span>03</span><span>What moves fastest</span></div>
         <h2 class="section-h">Which used Toyotas <em>buyers ask for most</em>.</h2>
-        <p class="lede">Used demand here is not random. The models that move fastest off our lot map closely to how people actually drive in National City and the South Bay, short commutes up the 5, weekend runs to the border or out east, and families who want one vehicle that does everything.</p>
+        <p class="lede no-cap">Used demand here isn't random. The models that move fastest off our lot map closely to how people actually drive in National City and the South Bay: short commutes and weekend runs to the border or out east. Families here often want one vehicle that does everything.</p>
 
-        <p>A few patterns worth knowing as you shop:</p>
+        <p>The most popular models include:</p>
 
         <ul class="bullets">
-          <li><strong>RAV4 and RAV4 Hybrid.</strong> The compact SUV that anchors most used searches. Buyers want the cargo room and ground clearance without a full-size footprint, and the Hybrid's fuel numbers, which you can confirm yourself at <a href="https://www.fueleconomy.gov/" rel="noopener" target="_blank">fueleconomy.gov</a>, make it the value play for high-mileage commuters. Certified RAV4s rarely sit long.</li>
-          <li><strong>Camry.</strong> The midsize sedan that built Toyota's reputation for going 150,000 miles without drama. A used Camry is the textbook "trust the car behind the price" purchase, and it is where a Certified powertrain warranty pays for itself in peace of mind.</li>
-          <li><strong>Corolla.</strong> First-car and commuter territory. Low running costs, strong resale, and an easy entry point for a buyer shopping the bottom of the used market who still wants Toyota reliability.</li>
-          <li><strong>Tacoma.</strong> Trucks hold value harder than almost anything else we sell, which cuts both ways: a used Tacoma is a sound long-term asset, but it also means the "cheap used truck" almost never exists. We would rather be straight about that than pretend a bargain is hiding.</li>
-          <li><strong>Highlander and 4Runner.</strong> Three-row and off-road-capable buyers who need room for a family or gear. Lower volume used, so when one comes in certified, it is worth calling about quickly.</li>
+          <li><strong>RAV4 and RAV4 Hybrid.</strong> The ever-popular compact SUV. Buyers want the cargo room and ground clearance without a full-size footprint, and the Hybrid's fuel numbers (which you can confirm yourself at <a href="https://www.fueleconomy.gov/" rel="noopener" target="_blank">fueleconomy.gov</a>) make it the value play for high-mileage commuters. Certified RAV4s rarely sit long.</li>
+          <li><strong>Camry.</strong> The midsize sedan that built Toyota's reputation for effortlessly getting to 150,000 miles. A used Camry is where a Certified powertrain warranty pays for itself in peace of mind.</li>
+          <li><strong>Corolla.</strong> The classic first car. Low running costs, strong resale, and an easy entry point for a buyer shopping the more affordable end of the market who still wants Toyota reliability.</li>
+          <li><strong>Tacoma.</strong> Trucks hold on to their value more than almost anything else we sell, which cuts both ways: a used Tacoma is a sound long-term asset, but it also means the "cheap used truck" almost never exists. We'll tell you that now rather than pretend a bargain is hiding.</li>
+          <li><strong>Highlander and 4Runner.</strong> Three-row and off-road-capable vehicles for buyers who need room for a family or gear. Lower volume used, so when one comes in certified, it's worth calling about quickly.</li>
         </ul>
 
         <p>Inventory changes daily, so treat this as a map of what tends to be here, not a promise of what is on the lot this hour. Check toyotadalton.com for live stock, then call <a class="tel" href="tel:+16194745573">(619) 474-5573</a> and we will tell you exactly what is available in the model you want.</p>
@@ -1425,20 +1434,20 @@
       <section class="s" id="beyond-badge">
         <div class="section-num"><span>04</span><span>Beyond the badge</span></div>
         <h2 class="section-h">What you are really buying, <em>beyond the badge</em>.</h2>
-        <p class="lede">A used Toyota is bought on reputation for a reason, and the reputation is measurable. Three numbers are worth checking before you fall for a sticker.</p>
+        <p class="lede no-cap">Toyotas, even used, enjoy their reputation for a reason. Here are three measurable factors behind the brand's reputation.</p>
 
         <h3>Resale value</h3>
-        <p>When you sell or trade a vehicle later, the offer you get back is partly a verdict on how the model held up, and Toyota and Lexus models consistently sit near the top of long-term value rankings. That matters most to a used buyer, because you are stepping into the part of the ownership curve where depreciation has already done its steepest work.</p>
+        <p>Toyota and Lexus models consistently sit near the top of long-term value rankings. That matters to a used buyer, because you are stepping into the part of the ownership curve where depreciation has already done its steepest work.</p>
 
         <h3>Fuel economy</h3>
-        <p>Two cars at the same price can cost very different amounts to drive. The federal government publishes verified MPG figures for nearly every vehicle on the road at <a href="https://www.fueleconomy.gov/" rel="noopener" target="_blank">fueleconomy.gov</a>, run by the EPA and the U.S. Department of Energy, and it is the cleanest apples-to-apples comparison you will find. A used RAV4 Hybrid and a used midsize crossover from another brand can look identical on the windshield and diverge by hundreds of dollars a year at the pump. We pull those figures with buyers when they are torn between two units.</p>
+        <p>Toyota cars often run more efficiently than cars from other brands. In practice, that means two cars at the same price can cost very different amounts to drive. The federal government publishes verified MPG figures for nearly every vehicle on the road at <a href="https://www.fueleconomy.gov/" rel="noopener" target="_blank">fueleconomy.gov</a>, run by the EPA and the U.S. Department of Energy, and it's the cleanest apples-to-apples comparison you will find. A used RAV4 Hybrid and a used midsize crossover from another brand can look identical on the exterior, but diverge by hundreds of dollars a year at the pump. We pull those figures with buyers when they're having trouble deciding.</p>
 
         <blockquote class="pull">
           Before you commit to any used car, from us or anyone, run the VIN through the federal recall database. It tells you in seconds whether a vehicle has open recalls.
         </blockquote>
 
-        <h3>Safety and open recalls</h3>
-        <p>Run the VIN through the federal recall database at <a href="https://www.nhtsa.gov/recalls" rel="noopener" target="_blank">nhtsa.gov</a>, the National Highway Traffic Safety Administration. On our certified and used Toyotas, our service team checks for open NHTSA recalls and completes any outstanding factory recall work as part of reconditioning, because a recall repair from Toyota is free regardless of who owned the car before. We would rather close that out than hand you a homework assignment.</p>
+        <h3>Safety</h3>
+        <p>Toyotas are some of the safest cars on the road, but we don't rely on reputation alone. On our certified and used Toyotas, our service team checks for open NHTSA recalls and completes any outstanding factory recall work as part of reconditioning, because a recall repair from Toyota is free regardless of who owned the car before. We would rather close that out than hand you something with pending maintenance. If you want, you can run the VIN of the car you're looking at through the federal recall database at <a href="https://www.nhtsa.gov/recalls" rel="noopener" target="_blank">nhtsa.gov</a>.</p>
       </section>
     </div>
 
@@ -1477,7 +1486,7 @@
       <aside class="cta-inline" aria-labelledby="cta-inline-heading">
         <div class="eyebrow">Dalton Toyota National City</div>
         <h3 id="cta-inline-heading">See today's used car offers.</h3>
-        <p class="lede">Used and Certified Pre-Owned vehicles move fast on the Mile of Cars. Browse current inventory at toyotadalton.com, then call to confirm a specific vehicle is still available and ask for the CARFAX report and certification tier before you drive over.</p>
+        <p class="lede no-cap">Used and Certified Pre-Owned vehicles move fast on the Mile of Cars. Browse current inventory at toyotadalton.com, then call to confirm a specific vehicle is still available and ask for the CARFAX report and certification tier before you drive over.</p>
         <div class="actions">
           <a class="btn primary" href="https://www.toyotadalton.com/searchused.aspx">Browse used inventory <span class="arrow">→</span></a>
           <a class="btn ghost" href="tel:+16194745573">Call · (619) 474-5573</a>
@@ -1523,7 +1532,7 @@
       <section class="s" id="ownership">
         <div class="section-num"><span>06</span><span>Ownership &amp; service</span></div>
         <h2 class="section-h">What ownership <em>looks like here</em>.</h2>
-        <p class="lede">The offer gets you in the door; the years after are what make it a good decision. A used vehicle deserves a service department that knows the brand, and ours is on-site at the same National City location.</p>
+        <p class="lede no-cap">The offer gets you in the door, but the years after are what really make it a good decision. A used vehicle deserves a service department that knows the brand, and ours is right here at the same National City location.</p>
 
         <p>The people who sell you the car are the same store you will come back to for maintenance and parts, sales, service, and parts all under one roof at 2400 National City Blvd. Our service department runs Monday through Friday 7:00 AM to 6:00 PM and Saturday 8:00 AM to 5:00 PM, closed Sunday, and parts keeps the same hours.</p>
 
@@ -1533,14 +1542,14 @@
           If your used Toyota still carries Certified Pre-Owned coverage, warranty work and covered repairs are handled in-house by the technicians the factory trained.
         </blockquote>
 
-        <p>You are not bouncing between a selling dealer and a service shop that have never spoken. That continuity is one more reason to service the car where you bought it.</p>
+        <p>You aren't bouncing between a seller and a service shop that have never spoken to each other. Continuity is one more reason to service the car where you bought it.</p>
       </section>
 
       <!-- §07 How buying a used vehicle here works -->
       <section class="s" id="how-it-works">
         <div class="section-num"><span>07</span><span>The path to keys</span></div>
-        <h2 class="section-h">How buying a used vehicle <em>here works</em>.</h2>
-        <p class="lede">Here is the path from search to keys.</p>
+        <h2 class="section-h">The buying process <em>step by step</em>.</h2>
+        <p class="lede no-cap">Here is the path from search to keys.</p>
 
         <h3>1. Check inventory online</h3>
         <p>See which used and Certified Pre-Owned vehicles are in stock at toyotadalton.com, with current pricing, mileage, and details. Note which units are tagged Certified, those carry the factory backing described above.</p>
@@ -1561,9 +1570,9 @@
       <section class="s" id="fees">
         <div class="section-num"><span>08</span><span>Fees &amp; the total</span></div>
         <h2 class="section-h">A word on fees <em>and the total number</em>.</h2>
-        <p class="lede">We will not pretend to quote you a final out-the-door price on a web page, because the honest figure depends on the specific vehicle, your trade, and how you choose to pay.</p>
+        <p class="lede no-cap">We will not pretend to quote you a final out-the-door price on a web page. The actual honest figure depends on the specific vehicle, if you're trading, and how you choose to pay.</p>
 
-        <p>What we will commit to is showing you the breakdown in person rather than burying it. The advertised price on a used car is a starting point; California sales tax, title, registration, and any documentation fee are separate, and they apply at every dealership in the state. When you sit down with us, you will see each line. If a number on the worksheet does not make sense to you, ask, we would rather spend two minutes explaining a line item than have you leave unsure.</p>
+        <p>What we will commit to is showing you the breakdown in person rather than hiding it. The advertised price on a used car is a starting point. California sales tax, title, registration, and any documentation fee are separate, and they apply at every dealership in the state. When you sit down with us, you will see each line. If a number on the worksheet does not make sense to you, ask. We would rather spend two minutes explaining a line item than have you leave unsure.</p>
 
         <h3>Reach us</h3>
         <ul class="bullets">
